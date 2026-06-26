@@ -1,0 +1,51 @@
+{
+  "name": "obsidian-brainstorm",
+  "version": "2.0.0",
+  "description": "Obsidian Brainstorm — MCP server for Claude Desktop to read, write, search, and navigate Obsidian vaults with backlinks, daily notes, tags, multi-vault, and more.",
+  "main": "dist/index.js",
+  "bin": {
+    "obsidian-brainstorm": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "obsidian",
+    "claude",
+    "notes",
+    "knowledge-graph",
+    "pkm",
+    "daily-notes",
+    "markdown"
+  ],
+  "author": "eBrainiac",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eBrainiac/Obsidian-Brainstorm-MCP.git"
+  },
+  "bugs": {
+    "url": "https://github.com/eBrainiac/Obsidian-Brainstorm-MCP/issues"
+  },
+  "homepage": "https://github.com/eBrainiac/Obsidian-Brainstorm-MCP#readme",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist/",
+    "setup.ps1",
+    "README.md"
+  ]
+}
